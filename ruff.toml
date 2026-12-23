@@ -1,0 +1,7 @@
+# Configuration for https://github.com/astral-sh/ruff/
+
+line-length = 180
+
+[lint]
+extend-select = ["ALL"]
+ignore = ["ANN001","ANN202","PTH","S311","S603","T201"]

@@ -1,0 +1,13 @@
+# Generate or include questions. The fields have the following meaning:
+# question-file,variants,element,question,bareme
+#
+# * If question-file ends with ".tex", it is included in the output as-is.
+#   Otherwise, it is executed using asmqgen.py and parametrized with variants,
+#   element, etc. as given.
+#   NOTE: Values are passed literally, e.g. for bareme, a proper AMC \bareme{}-
+#   string must be passed!
+# * Empty parameters are not passed to asmqgen.py (hence, taking defaults), if
+#   variants is empty, it defaults to 1.
+#
+questions/example.c,,,,1
+questions/example-text.tex,,,,1

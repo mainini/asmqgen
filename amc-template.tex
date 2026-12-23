@@ -1,0 +1,146 @@
+\documentclass[a4paper]{article}
+
+\usepackage[utf8x]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{listings}
+\lstset{basicstyle=\ttfamily}
+\usepackage{enumitem}
+
+\usepackage[box,completemulti,ensemble]{automultiplechoice}
+
+\newcommand{\DE}[1]{{\noindent\em #1}}
+\newcommand{\FR}[1]{{\noindent #1}}
+\newcommand{\EN}[1]{{\noindent\sf #1}}
+
+\usepackage{verbatimbox}
+\usepackage{fp}
+
+\begin{document}
+
+\def\AMCformQuestion#1{\vspace{\AMCformVSpace}\par {\sc Question #1 :} }
+
+%%%%% Begin questions
+[= questions =]
+%%%%% End questions
+
+\onecopy{1}{
+
+\noindent{\bf \hfill Multiple choice test  \hfill}
+
+\vspace*{.5cm}
+\begin{minipage}{.4\linewidth}
+  \centering\large\bf [= title =]
+\end{minipage}
+
+\begin{center}
+ \begin{minipage}{\linewidth}
+  \DE{
+    \begin{itemize}[noitemsep]
+      \item Dauer : 60 Minuten.
+
+      \item Erlaubtes Zusatzmaterial : Vier A4-Seiten (doppelseitig) Notizen, Kopien etc.
+
+      \item Taschenrechner und sonstige elektronische Geräte sind nicht
+      erlaubt!
+
+      \item Fragen mit dem Zeichen \multiSymbole{} können keine, eine oder
+      mehrere richtige Antworten haben. Andere Fragen haben eine
+      einzige richtige Antwort.
+      \end{itemize}
+  }
+ \end{minipage}
+
+  \vspace{1ex}
+
+   \begin{minipage}{\linewidth}
+  \FR{
+    \begin{itemize}[noitemsep]
+      \item Durée : 60 minutes.
+
+      \item Des notes sur maximum 4 pages A4 recto verso sont autorisées.
+
+      \item L'usage de la calculatrice n'est pas autorisé.
+
+      \item L'usage des gadgets electroniques est interdit (telephone,
+      smartphone, smartwatch, smart-quoi-que-ce-soit etc.).
+
+    \item Les questions utilisant le signe \multiSymbole{} peuvent avoir
+      zéro, une ou plusieurs réponses correctes. D'autres questions
+      n'ont qu'une seule réponse.
+    \end{itemize}
+  }
+   \end{minipage}
+  \vspace{1ex}
+
+  \begin{minipage}{\linewidth}
+  \EN{
+    \begin{itemize}[noitemsep]
+       \item Duration : 60 minutes.
+
+       \item Notes on at most four pages of A4 paper (double-sided) are allowed.
+
+       \item Calculators and any other electronic devices are not allowed!
+
+       \item Questions using the sign \multiSymbole{} may have zero, one or
+      several correct answers.  Other questions have a single correct
+      answer.
+    \end{itemize}
+  }
+  \end{minipage}
+\end{center}
+
+\vspace{1ex}
+
+\begin{center}
+  \hrule\vspace{2mm}
+  \bf\Large Assembler ([= points =])
+  \vspace{1mm}\hrule
+\end{center}
+
+\DE{Kreuzen Sie \textbf{auf dem separaten Antwortblatt} für jede Frage an, welche Werte die gegebenen Register nach der Ausführung des Codes haben.}
+
+\FR{Sélectionnez \textbf{sur la feuille de réponses} pour chacune des questions suivantes, quelle est la valeur respective des registres donnés après l'execution du code.}
+
+\EN{For each of the following questions, select \textbf{on the separate response sheet}, which values the given registers have after execution of the code.}
+
+%%%%% Begin shuffle and insert groups
+[% for element in elements %]
+\shufflegroup{[= element =]}
+\insertgroup{[= element =]}
+[% endfor %]
+%%%%% End shuffle and insert groups
+
+\clearpage
+\AMCcleardoublepage
+
+\AMCdebutFormulaire
+
+{\large\bf Antworten / Réponses / Solutions:}
+\hfill
+\champnom{
+  \fbox{
+    \begin{minipage}{.5\linewidth}
+      Name + Vorname / Nom et prénom / Last- and Firstname :\par
+      \vspace*{.5cm}\dotfill
+      \vspace*{1mm}
+    \end{minipage}
+  }
+}
+
+\begin{center}
+  \DE{Alle Antworten müssen auf dieses Blatt geschrieben werden. Antworten auf anderen Blättern werden nicht berücksichtigt.}
+
+  \FR{Les réponses aux questions sont à donner exclusivement sur cette feuille: les réponses données sur les feuilles précédentes ne seront pas prises en compte.}
+
+  \EN{Answers to all questions are to be given exclusively on this sheet. Answers given on other sheets will not be taken into account.}
+\end{center}
+
+\formulaire
+
+\AMCcleardoublepage
+
+} % onecopy{1}
+
+\end{document}
